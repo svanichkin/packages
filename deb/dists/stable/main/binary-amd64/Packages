@@ -1,18 +1,18 @@
 Package: say
 Architecture: amd64
-Version: 3.0.3
+Version: 3.0.4
 Priority: optional
 Section: net
 Maintainer: s.vanichkin <svanichkin@users.noreply.github.com>
 Installed-Size: 25838
 Recommends: libasound2t64 | libasound2, libpulse0
 Conflicts: gnustep-gui-runtime
-Filename: pool/say_3.0.3_amd64.deb
-Size: 10023998
-MD5sum: 41e7ad540e58eb5f2d14282fc8cdb828
-SHA1: 29ce10cdd6157153f1e0f60ad67094088954134b
-SHA256: 9db5ab344dc83093c2b6acef324b4f1ac622cd60c8a14a8f32f413260feb75ad
-SHA512: 7f3071b504c1d7579707be466c2712d8eb543e85fa18cc2ee058748857a55c78079e22075030686f04e35c9e518d78459aebed594f2af35a28d7872c71c36b87
+Filename: pool/say_3.0.4_amd64.deb
+Size: 10024168
+MD5sum: d6b5d93a424c01bf206706297e2ad6e9
+SHA1: e741bf452a6fb10f4d4d3f0e141ca8d648be6036
+SHA256: 63e465de992b4c15130531fdabfd7438d9b311773f90bf3a3e18d23ca24afda0
+SHA512: e918e9dc26e4b62685687d2ab6155a220f35385a67d9ae928a92022b08967835969e8018bed7b49db609cb315af542a3f9953b5d93e45346ea6fc398dd38f2be
 Homepage: https://github.com/svanichkin/say
 Description: Peer-to-peer video calls over Yggdrasil, in the terminal.
  Calls go directly between two devices, with no server in between.
