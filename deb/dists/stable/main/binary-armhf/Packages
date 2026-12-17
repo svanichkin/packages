@@ -1,18 +1,18 @@
 Package: say
 Architecture: armhf
-Version: 3.0.5
+Version: 3.0.7
 Priority: optional
 Section: net
 Maintainer: s.vanichkin <svanichkin@users.noreply.github.com>
-Installed-Size: 24196
+Installed-Size: 24422
 Recommends: libasound2t64 | libasound2, libpulse0
 Conflicts: gnustep-gui-runtime
-Filename: pool/say_3.0.5_armhf.deb
-Size: 9580412
-MD5sum: 73ed487857586920298160039008301c
-SHA1: 2e3691f0a21029e9c9b11940191589f6de74c1c0
-SHA256: bbbc04652d8f6c14d1d3d978ed4111ecf40eaa91be5ead7233450c3df9263073
-SHA512: fd8b0e2526101e001eac744aa2c03be0bbe98670a54612b623369942e817cbf378963863c41804fa7f90192d9f057ff96cc2bd5f74486de9443a6d675dbe3995
+Filename: pool/say_3.0.7_armhf.deb
+Size: 9655532
+MD5sum: ad99ad3cfefe36bb788a5c6ed324acbf
+SHA1: dc4a253845da73736c63675ec1d2bd8205862d1f
+SHA256: efb030cdb331a75f920313b77a4e760277b204df96ab0fb835fb4464fcd968ae
+SHA512: 7ce01ff465893dc41717e9ee2b053dbafafa22ebb0fd7c254d6a99837e6e58543d104870b32c772753e84aa2fcfc85d7b7db7436f612594fb31a68f4f0fff4e7
 Homepage: https://github.com/svanichkin/say
 Description: Peer-to-peer video calls over Yggdrasil, in the terminal.
  Calls go directly between two devices, with no server in between.
